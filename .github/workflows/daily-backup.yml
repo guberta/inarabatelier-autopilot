@@ -1,0 +1,41 @@
+name: Daily backup
+
+on:
+  schedule:
+    - cron: "15 4 * * *"   # every day 04:15 UTC (05:15 in Germany in winter)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: etsy   # never run two Etsy jobs at once (they share one login token)
+  cancel-in-progress: false
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Snapshot the shop
+        env:
+          ETSY_KEYSTRING: ${{ secrets.ETSY_KEYSTRING }}
+          ETSY_SHARED_SECRET: ${{ secrets.ETSY_SHARED_SECRET }}
+          ETSY_REFRESH_TOKEN: ${{ secrets.ETSY_REFRESH_TOKEN }}
+          ETSY_SHOP_ID: ${{ secrets.ETSY_SHOP_ID }}
+          SECRETS_PAT: ${{ secrets.SECRETS_PAT }}
+        run: python3 scripts/backup.py
+      - name: Commit if anything changed
+        run: |
+          git config user.name "inarabatelier-autopilot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add backups
+          if git diff --cached --quiet; then
+            echo "No changes since the last backup."
+          else
+            git commit -m "Daily backup $(date -u +%F)"
+            git push
+          fi
