@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Etsy login – InaraBAtelier Autopilot</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 40rem; margin: 3rem auto; padding: 0 1rem; line-height: 1.5; }
+  code { display: block; padding: .75rem; background: #f3f3f3; border-radius: 6px; word-break: break-all; }
+  button { margin-top: .75rem; padding: .5rem 1rem; font-size: 1rem; cursor: pointer; }
+  .err { color: #b00020; }
+</style>
+</head>
+<body>
+<h1>Almost done</h1>
+<div id="out">Reading Etsy's answer…</div>
+<script>
+  // This page only displays the one-time code. Nothing is sent anywhere.
+  // The code is useless without the secret verifier that stays on your Mac.
+  const p = new URLSearchParams(location.search);
+  const out = document.getElementById('out');
+  if (p.get('error')) {
+    out.innerHTML = '<p class="err">Etsy returned an error: ' +
+      (p.get('error_description') || p.get('error')).replace(/</g, '&lt;') + '</p>';
+  } else if (p.get('code')) {
+    const full = location.href;
+    out.innerHTML = '<p>Copy this whole line and paste it into the Terminal window that is waiting for it:</p>' +
+      '<code id="c"></code><button id="b">Copy</button>';
+    document.getElementById('c').textContent = full;
+    document.getElementById('b').onclick = () =>
+      navigator.clipboard.writeText(full).then(() => document.getElementById('b').textContent = 'Copied ✓');
+  } else {
+    out.textContent = 'No login code found. Start the login again from the Terminal.';
+  }
+</script>
+</body>
+</html>
