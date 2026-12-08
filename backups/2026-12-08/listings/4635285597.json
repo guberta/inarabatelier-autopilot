@@ -1,0 +1,363 @@
+{
+  "buyer_price": null,
+  "created_timestamp": 1796739957,
+  "creation_timestamp": 1796739957,
+  "description": "Eine besondere Art, eine Flasche Wein zu verschenken! 🍷\n\nDiese handgemachte Weintasche besteht aus weichem Filz und verfügt über einen dekorativen Makramee-Griff sowie eine liebevolle Handstickerei.\n\nJede Tasche wird mit viel Liebe zum Detail gefertigt und ist ein kleines Unikat.\n\nDetails:\n\nMaterial: Filz\n\nGriff: handgefertigtes Makramee\n\nDekoration: handgestickte Details\n\nHandgemacht mit Liebe zum Detail\n\nVerschiedene Designs erhältlich\n\nPerfekt als originelle Geschenkverpackung für Weinliebhaber, Geburtstage, Einladungen oder besondere Anlässe.\n\nBitte beachten: Jede Tasche hat ihr eigenes Design. Die Fotos zeigen die verfügbaren Varianten.",
+  "ecgt_after_sales_service_info": null,
+  "ecgt_commercial_guarantee_enabled": null,
+  "ecgt_garan_brand": null,
+  "ecgt_garan_guarantee_details": null,
+  "ecgt_garan_model": null,
+  "ecgt_garan_years": null,
+  "ecgt_other_commercial_guarantee_details": null,
+  "ecgt_software_update_details": null,
+  "ending_timestamp": 1807190757,
+  "featured_rank": -1,
+  "file_data": null,
+  "gpsr_manufacturer_id": null,
+  "gpsr_manufacturer_type": null,
+  "gpsr_responsible_person_id": null,
+  "gpsr_responsible_person_type": null,
+  "gpsr_safety_warnings": null,
+  "gpsr_serial_number": null,
+  "has_variations": true,
+  "images": [
+    {
+      "alt_text": null,
+      "blue": 58,
+      "brightness": 84,
+      "created_timestamp": 1796739957,
+      "creation_tsz": 1796739957,
+      "full_height": 2250,
+      "full_width": 3000,
+      "green": 65,
+      "hex_code": "D8413A",
+      "hue": 2,
+      "is_black_and_white": false,
+      "listing_id": 4635285597,
+      "listing_image_id": 9051934179,
+      "local_file": "backups/images/9051934179.jpg",
+      "rank": 1,
+      "red": 216,
+      "saturation": 73,
+      "url_170x135": "https://i.etsystatic.com/63547306/r/il/a9d02d/9051934179/il_170x135.9051934179_6zl1.jpg",
+      "url_570xN": "https://i.etsystatic.com/63547306/r/il/a9d02d/9051934179/il_570xN.9051934179_6zl1.jpg",
+      "url_75x75": "https://i.etsystatic.com/63547306/r/il/a9d02d/9051934179/il_75x75.9051934179_6zl1.jpg",
+      "url_fullxfull": "https://i.etsystatic.com/63547306/r/il/a9d02d/9051934179/il_fullxfull.9051934179_6zl1.jpg"
+    },
+    {
+      "alt_text": null,
+      "blue": 194,
+      "brightness": 88,
+      "created_timestamp": 1796739957,
+      "creation_tsz": 1796739957,
+      "full_height": 3000,
+      "full_width": 2250,
+      "green": 206,
+      "hex_code": "E1CEC2",
+      "hue": 23,
+      "is_black_and_white": false,
+      "listing_id": 4635285597,
+      "listing_image_id": 9051934137,
+      "local_file": "backups/images/9051934137.jpg",
+      "rank": 2,
+      "red": 225,
+      "saturation": 13,
+      "url_170x135": "https://i.etsystatic.com/63547306/r/il/cd192e/9051934137/il_170x135.9051934137_nwbx.jpg",
+      "url_570xN": "https://i.etsystatic.com/63547306/r/il/cd192e/9051934137/il_570xN.9051934137_nwbx.jpg",
+      "url_75x75": "https://i.etsystatic.com/63547306/r/il/cd192e/9051934137/il_75x75.9051934137_nwbx.jpg",
+      "url_fullxfull": "https://i.etsystatic.com/63547306/r/il/cd192e/9051934137/il_fullxfull.9051934137_nwbx.jpg"
+    },
+    {
+      "alt_text": null,
+      "blue": 190,
+      "brightness": 86,
+      "created_timestamp": 1796739957,
+      "creation_tsz": 1796739957,
+      "full_height": 3000,
+      "full_width": 2250,
+      "green": 202,
+      "hex_code": "DDCABE",
+      "hue": 23,
+      "is_black_and_white": false,
+      "listing_id": 4635285597,
+      "listing_image_id": 9004114802,
+      "local_file": "backups/images/9004114802.jpg",
+      "rank": 3,
+      "red": 221,
+      "saturation": 14,
+      "url_170x135": "https://i.etsystatic.com/63547306/r/il/a69efc/9004114802/il_170x135.9004114802_ed11.jpg",
+      "url_570xN": "https://i.etsystatic.com/63547306/r/il/a69efc/9004114802/il_570xN.9004114802_ed11.jpg",
+      "url_75x75": "https://i.etsystatic.com/63547306/r/il/a69efc/9004114802/il_75x75.9004114802_ed11.jpg",
+      "url_fullxfull": "https://i.etsystatic.com/63547306/r/il/a69efc/9004114802/il_fullxfull.9004114802_ed11.jpg"
+    },
+    {
+      "alt_text": null,
+      "blue": 196,
+      "brightness": 90,
+      "created_timestamp": 1796739957,
+      "creation_tsz": 1796739957,
+      "full_height": 3000,
+      "full_width": 2250,
+      "green": 209,
+      "hex_code": "E6D1C4",
+      "hue": 22,
+      "is_black_and_white": false,
+      "listing_id": 4635285597,
+      "listing_image_id": 9051934149,
+      "local_file": "backups/images/9051934149.jpg",
+      "rank": 4,
+      "red": 230,
+      "saturation": 14,
+      "url_170x135": "https://i.etsystatic.com/63547306/r/il/1fa118/9051934149/il_170x135.9051934149_9elp.jpg",
+      "url_570xN": "https://i.etsystatic.com/63547306/r/il/1fa118/9051934149/il_570xN.9051934149_9elp.jpg",
+      "url_75x75": "https://i.etsystatic.com/63547306/r/il/1fa118/9051934149/il_75x75.9051934149_9elp.jpg",
+      "url_fullxfull": "https://i.etsystatic.com/63547306/r/il/1fa118/9051934149/il_fullxfull.9051934149_9elp.jpg"
+    },
+    {
+      "alt_text": null,
+      "blue": 202,
+      "brightness": 88,
+      "created_timestamp": 1796739957,
+      "creation_tsz": 1796739957,
+      "full_height": 3000,
+      "full_width": 2250,
+      "green": 214,
+      "hex_code": "E2D6CA",
+      "hue": 30,
+      "is_black_and_white": false,
+      "listing_id": 4635285597,
+      "listing_image_id": 9051934153,
+      "local_file": "backups/images/9051934153.jpg",
+      "rank": 5,
+      "red": 226,
+      "saturation": 10,
+      "url_170x135": "https://i.etsystatic.com/63547306/r/il/4d3313/9051934153/il_170x135.9051934153_gu3h.jpg",
+      "url_570xN": "https://i.etsystatic.com/63547306/r/il/4d3313/9051934153/il_570xN.9051934153_gu3h.jpg",
+      "url_75x75": "https://i.etsystatic.com/63547306/r/il/4d3313/9051934153/il_75x75.9051934153_gu3h.jpg",
+      "url_fullxfull": "https://i.etsystatic.com/63547306/r/il/4d3313/9051934153/il_fullxfull.9051934153_gu3h.jpg"
+    },
+    {
+      "alt_text": null,
+      "blue": 202,
+      "brightness": 89,
+      "created_timestamp": 1796739957,
+      "creation_tsz": 1796739957,
+      "full_height": 3000,
+      "full_width": 2250,
+      "green": 215,
+      "hex_code": "E5D7CA",
+      "hue": 28,
+      "is_black_and_white": false,
+      "listing_id": 4635285597,
+      "listing_image_id": 9051934157,
+      "local_file": "backups/images/9051934157.jpg",
+      "rank": 6,
+      "red": 229,
+      "saturation": 11,
+      "url_170x135": "https://i.etsystatic.com/63547306/r/il/fa9d64/9051934157/il_170x135.9051934157_av9u.jpg",
+      "url_570xN": "https://i.etsystatic.com/63547306/r/il/fa9d64/9051934157/il_570xN.9051934157_av9u.jpg",
+      "url_75x75": "https://i.etsystatic.com/63547306/r/il/fa9d64/9051934157/il_75x75.9051934157_av9u.jpg",
+      "url_fullxfull": "https://i.etsystatic.com/63547306/r/il/fa9d64/9051934157/il_fullxfull.9051934157_av9u.jpg"
+    },
+    {
+      "alt_text": null,
+      "blue": 74,
+      "brightness": 82,
+      "created_timestamp": 1796739957,
+      "creation_tsz": 1796739957,
+      "full_height": 3000,
+      "full_width": 2250,
+      "green": 48,
+      "hex_code": "D2304A",
+      "hue": 350,
+      "is_black_and_white": false,
+      "listing_id": 4635285597,
+      "listing_image_id": 9051934487,
+      "local_file": "backups/images/9051934487.jpg",
+      "rank": 7,
+      "red": 210,
+      "saturation": 77,
+      "url_170x135": "https://i.etsystatic.com/63547306/r/il/23bc8e/9051934487/il_170x135.9051934487_s5ll.jpg",
+      "url_570xN": "https://i.etsystatic.com/63547306/r/il/23bc8e/9051934487/il_570xN.9051934487_s5ll.jpg",
+      "url_75x75": "https://i.etsystatic.com/63547306/r/il/23bc8e/9051934487/il_75x75.9051934487_s5ll.jpg",
+      "url_fullxfull": "https://i.etsystatic.com/63547306/r/il/23bc8e/9051934487/il_fullxfull.9051934487_s5ll.jpg"
+    }
+  ],
+  "inventory": {
+    "listing": null,
+    "price_on_property": [],
+    "products": [
+      {
+        "is_deleted": false,
+        "offerings": [
+          {
+            "is_deleted": false,
+            "is_enabled": true,
+            "offering_id": 36658312536,
+            "price": {
+              "amount": 2500,
+              "currency_code": "EUR",
+              "divisor": 100
+            },
+            "quantity": 12,
+            "readiness_state_id": 1468925258549
+          }
+        ],
+        "product_id": 36727236436,
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Weintasche",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              573283214536
+            ],
+            "values": [
+              "Happy Juice"
+            ]
+          }
+        ],
+        "sku": ""
+      },
+      {
+        "is_deleted": false,
+        "offerings": [
+          {
+            "is_deleted": false,
+            "is_enabled": true,
+            "offering_id": 36499922839,
+            "price": {
+              "amount": 2500,
+              "currency_code": "EUR",
+              "divisor": 100
+            },
+            "quantity": 12,
+            "readiness_state_id": 1468925258549
+          }
+        ],
+        "product_id": 36346618511,
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Weintasche",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              180250065423
+            ],
+            "values": [
+              "Wine Not?"
+            ]
+          }
+        ],
+        "sku": ""
+      },
+      {
+        "is_deleted": false,
+        "offerings": [
+          {
+            "is_deleted": false,
+            "is_enabled": true,
+            "offering_id": 36499922837,
+            "price": {
+              "amount": 2500,
+              "currency_code": "EUR",
+              "divisor": 100
+            },
+            "quantity": 12,
+            "readiness_state_id": 1468925258549
+          }
+        ],
+        "product_id": 36346618509,
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Weintasche",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1541553751475
+            ],
+            "values": [
+              "Wein Geht Immer"
+            ]
+          }
+        ],
+        "sku": ""
+      }
+    ],
+    "quantity_on_property": [],
+    "readiness_state_on_property": [],
+    "sku_on_property": []
+  },
+  "is_customizable": false,
+  "is_personalizable": false,
+  "is_private": false,
+  "is_supply": false,
+  "is_taxable": true,
+  "item_dimensions_unit": null,
+  "item_height": null,
+  "item_length": null,
+  "item_weight": null,
+  "item_weight_unit": null,
+  "item_width": null,
+  "language": "en-US",
+  "last_modified_timestamp": 1796739957,
+  "listing_id": 4635285597,
+  "listing_type": "physical",
+  "materials": [],
+  "non_taxable": false,
+  "num_favorers": 0,
+  "personalization": null,
+  "price": {
+    "amount": 2500,
+    "currency_code": "EUR",
+    "divisor": 100
+  },
+  "processing_max": 2,
+  "processing_min": 1,
+  "production_partners": [],
+  "quantity": 12,
+  "readiness_state_id": 1468925258549,
+  "return_policy_id": 1468924721771,
+  "rich_description": null,
+  "shipping_profile": null,
+  "shipping_profile_id": 296983798974,
+  "shop": null,
+  "shop_id": 63547306,
+  "shop_section_id": null,
+  "should_auto_renew": true,
+  "skus": [],
+  "state": "active",
+  "state_timestamp": 1796739957,
+  "style": [],
+  "suggested_title": null,
+  "tags": [
+    "wine bag",
+    "gift idea",
+    "Weintasche",
+    "Weinflaschenhalter",
+    "Wein Geschenk",
+    "Makramee Tasche",
+    "Handbestickt",
+    "Handgemacht",
+    "Flaschentasche",
+    "Geschenkidee",
+    "Weinzubehör",
+    "Geschenk für Sie",
+    "Geschenk für Ihn"
+  ],
+  "taxonomy_id": 152,
+  "title": "Handgemachte Weintasche aus Filz – Weinflaschenhalter mit Makramee-Griff und Stickerei, Wein Geschenk",
+  "translations": null,
+  "updated_timestamp": 1796739957,
+  "url": "https://www.etsy.com/listing/4635285597/handgemachte-weintasche-aus-filz",
+  "user": null,
+  "user_id": 1181611731,
+  "videos": null,
+  "views": 0,
+  "when_made": "2020_2026",
+  "who_made": "i_did"
+}
