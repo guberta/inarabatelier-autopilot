@@ -1,0 +1,360 @@
+{
+  "buyer_price": null,
+  "created_timestamp": 1796820101,
+  "creation_timestamp": 1796820101,
+  "description": "Eine schöne und nachhaltige Art, Geschenke zu verpacken! 🌿\n\nFuroshiki ist eine traditionelle japanische Wickeltechnik, bei der quadratische Stofftücher zum Verpacken, Tragen und Aufbewahren verschiedener Gegenstände verwendet werden.\n\nDieses handgemachte Furoshiki-Tuch ist vielseitig einsetzbar und kann je nach Falt- und Knotentechnik als Geschenkverpackung, kleine Tasche oder dekoratives Accessoire verwendet werden.\n\n**Details:**\n- Größe: ca. 70 × 70 cm\n- Material: Stoff\n- Handgemacht mit Liebe zum Detail\n- Wiederverwendbar und vielseitig einsetzbar\n\nEine kreative und umweltfreundliche Alternative zu herkömmlichem Geschenkpapier – und ein besonderes Accessoire für deinen Alltag.\n\n**Ein Tuch, viele Möglichkeiten!**",
+  "ecgt_after_sales_service_info": null,
+  "ecgt_commercial_guarantee_enabled": null,
+  "ecgt_garan_brand": null,
+  "ecgt_garan_guarantee_details": null,
+  "ecgt_garan_model": null,
+  "ecgt_garan_years": null,
+  "ecgt_other_commercial_guarantee_details": null,
+  "ecgt_software_update_details": null,
+  "ending_timestamp": 1807270901,
+  "featured_rank": -1,
+  "file_data": null,
+  "gpsr_manufacturer_id": null,
+  "gpsr_manufacturer_type": null,
+  "gpsr_responsible_person_id": null,
+  "gpsr_responsible_person_type": null,
+  "gpsr_safety_warnings": null,
+  "gpsr_serial_number": null,
+  "has_variations": true,
+  "images": [
+    {
+      "alt_text": null,
+      "blue": 31,
+      "brightness": 69,
+      "created_timestamp": 1796820101,
+      "creation_tsz": 1796820101,
+      "full_height": 3000,
+      "full_width": 2250,
+      "green": 64,
+      "hex_code": "B1401F",
+      "hue": 13,
+      "is_black_and_white": false,
+      "listing_id": 4636096558,
+      "listing_image_id": 9057770181,
+      "local_file": "backups/images/9057770181.jpg",
+      "rank": 1,
+      "red": 177,
+      "saturation": 82,
+      "url_170x135": "https://i.etsystatic.com/63547306/r/il/ce3932/9057770181/il_170x135.9057770181_lgzs.jpg",
+      "url_570xN": "https://i.etsystatic.com/63547306/r/il/ce3932/9057770181/il_570xN.9057770181_lgzs.jpg",
+      "url_75x75": "https://i.etsystatic.com/63547306/r/il/ce3932/9057770181/il_75x75.9057770181_lgzs.jpg",
+      "url_fullxfull": "https://i.etsystatic.com/63547306/r/il/ce3932/9057770181/il_fullxfull.9057770181_lgzs.jpg"
+    },
+    {
+      "alt_text": null,
+      "blue": 32,
+      "brightness": 74,
+      "created_timestamp": 1796820101,
+      "creation_tsz": 1796820101,
+      "full_height": 3000,
+      "full_width": 2250,
+      "green": 69,
+      "hex_code": "BE4520",
+      "hue": 14,
+      "is_black_and_white": false,
+      "listing_id": 4636096558,
+      "listing_image_id": 9009950524,
+      "local_file": "backups/images/9009950524.jpg",
+      "rank": 2,
+      "red": 190,
+      "saturation": 83,
+      "url_170x135": "https://i.etsystatic.com/63547306/r/il/ccf346/9009950524/il_170x135.9009950524_9ffp.jpg",
+      "url_570xN": "https://i.etsystatic.com/63547306/r/il/ccf346/9009950524/il_570xN.9009950524_9ffp.jpg",
+      "url_75x75": "https://i.etsystatic.com/63547306/r/il/ccf346/9009950524/il_75x75.9009950524_9ffp.jpg",
+      "url_fullxfull": "https://i.etsystatic.com/63547306/r/il/ccf346/9009950524/il_fullxfull.9009950524_9ffp.jpg"
+    },
+    {
+      "alt_text": null,
+      "blue": 233,
+      "brightness": 94,
+      "created_timestamp": 1796820101,
+      "creation_tsz": 1796820101,
+      "full_height": 1466,
+      "full_width": 1073,
+      "green": 241,
+      "hex_code": "F0F1E9",
+      "hue": 67,
+      "is_black_and_white": false,
+      "listing_id": 4636096558,
+      "listing_image_id": 9057770057,
+      "local_file": "backups/images/9057770057.jpg",
+      "rank": 3,
+      "red": 240,
+      "saturation": 3,
+      "url_170x135": "https://i.etsystatic.com/63547306/r/il/069da2/9057770057/il_170x135.9057770057_dbi5.jpg",
+      "url_570xN": "https://i.etsystatic.com/63547306/r/il/069da2/9057770057/il_570xN.9057770057_dbi5.jpg",
+      "url_75x75": "https://i.etsystatic.com/63547306/r/il/069da2/9057770057/il_75x75.9057770057_dbi5.jpg",
+      "url_fullxfull": "https://i.etsystatic.com/63547306/r/il/069da2/9057770057/il_fullxfull.9057770057_dbi5.jpg"
+    },
+    {
+      "alt_text": null,
+      "blue": 207,
+      "brightness": 89,
+      "created_timestamp": 1796820101,
+      "creation_tsz": 1796820101,
+      "full_height": 3000,
+      "full_width": 2250,
+      "green": 215,
+      "hex_code": "E4D7CF",
+      "hue": 22,
+      "is_black_and_white": false,
+      "listing_id": 4636096558,
+      "listing_image_id": 9057770177,
+      "local_file": "backups/images/9057770177.jpg",
+      "rank": 4,
+      "red": 228,
+      "saturation": 9,
+      "url_170x135": "https://i.etsystatic.com/63547306/r/il/0b57e3/9057770177/il_170x135.9057770177_fv4v.jpg",
+      "url_570xN": "https://i.etsystatic.com/63547306/r/il/0b57e3/9057770177/il_570xN.9057770177_fv4v.jpg",
+      "url_75x75": "https://i.etsystatic.com/63547306/r/il/0b57e3/9057770177/il_75x75.9057770177_fv4v.jpg",
+      "url_fullxfull": "https://i.etsystatic.com/63547306/r/il/0b57e3/9057770177/il_fullxfull.9057770177_fv4v.jpg"
+    }
+  ],
+  "inventory": {
+    "listing": null,
+    "price_on_property": [],
+    "products": [
+      {
+        "is_deleted": false,
+        "offerings": [
+          {
+            "is_deleted": false,
+            "is_enabled": true,
+            "offering_id": 36680850694,
+            "price": {
+              "amount": 1500,
+              "currency_code": "EUR",
+              "divisor": 100
+            },
+            "quantity": 5,
+            "readiness_state_id": 1468925258549
+          }
+        ],
+        "product_id": 36369973509,
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Farbe",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1540667189554
+            ],
+            "values": [
+              "Rot mit kleineBlumen"
+            ]
+          }
+        ],
+        "sku": ""
+      },
+      {
+        "is_deleted": false,
+        "offerings": [
+          {
+            "is_deleted": false,
+            "is_enabled": true,
+            "offering_id": 36523317849,
+            "price": {
+              "amount": 1500,
+              "currency_code": "EUR",
+              "divisor": 100
+            },
+            "quantity": 5,
+            "readiness_state_id": 1468925258549
+          }
+        ],
+        "product_id": 36749814606,
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Farbe",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1541912914403
+            ],
+            "values": [
+              "grün mit Blumen"
+            ]
+          }
+        ],
+        "sku": ""
+      },
+      {
+        "is_deleted": false,
+        "offerings": [
+          {
+            "is_deleted": false,
+            "is_enabled": true,
+            "offering_id": 36523317847,
+            "price": {
+              "amount": 1500,
+              "currency_code": "EUR",
+              "divisor": 100
+            },
+            "quantity": 5,
+            "readiness_state_id": 1468925258549
+          }
+        ],
+        "product_id": 36369973507,
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Farbe",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1541912914477
+            ],
+            "values": [
+              "rot mit blauer Blume"
+            ]
+          }
+        ],
+        "sku": ""
+      },
+      {
+        "is_deleted": false,
+        "offerings": [
+          {
+            "is_deleted": false,
+            "is_enabled": true,
+            "offering_id": 36680850692,
+            "price": {
+              "amount": 1500,
+              "currency_code": "EUR",
+              "divisor": 100
+            },
+            "quantity": 5,
+            "readiness_state_id": 1468925258549
+          }
+        ],
+        "product_id": 36369973505,
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Farbe",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1541912914529
+            ],
+            "values": [
+              "blau mit Blumen"
+            ]
+          }
+        ],
+        "sku": ""
+      },
+      {
+        "is_deleted": false,
+        "offerings": [
+          {
+            "is_deleted": false,
+            "is_enabled": true,
+            "offering_id": 36680850690,
+            "price": {
+              "amount": 1500,
+              "currency_code": "EUR",
+              "divisor": 100
+            },
+            "quantity": 5,
+            "readiness_state_id": 1468925258549
+          }
+        ],
+        "product_id": 36749814604,
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Farbe",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1541912914581
+            ],
+            "values": [
+              "weinrot mit Sternen"
+            ]
+          }
+        ],
+        "sku": ""
+      }
+    ],
+    "quantity_on_property": [],
+    "readiness_state_on_property": [],
+    "sku_on_property": []
+  },
+  "is_customizable": false,
+  "is_personalizable": false,
+  "is_private": false,
+  "is_supply": false,
+  "is_taxable": true,
+  "item_dimensions_unit": null,
+  "item_height": null,
+  "item_length": null,
+  "item_weight": null,
+  "item_weight_unit": null,
+  "item_width": null,
+  "language": "en-US",
+  "last_modified_timestamp": 1796823801,
+  "listing_id": 4636096558,
+  "listing_type": "physical",
+  "materials": [],
+  "non_taxable": false,
+  "num_favorers": 0,
+  "personalization": null,
+  "price": {
+    "amount": 1500,
+    "currency_code": "EUR",
+    "divisor": 100
+  },
+  "processing_max": 2,
+  "processing_min": 1,
+  "production_partners": [],
+  "quantity": 5,
+  "readiness_state_id": 1468925258549,
+  "return_policy_id": 1468924721771,
+  "rich_description": null,
+  "shipping_profile": null,
+  "shipping_profile_id": 296983798974,
+  "shop": null,
+  "shop_id": 63547306,
+  "shop_section_id": null,
+  "should_auto_renew": true,
+  "skus": [],
+  "state": "active",
+  "state_timestamp": 1796820101,
+  "style": [],
+  "suggested_title": null,
+  "tags": [
+    "furoshiki cloth",
+    "gift wrap",
+    "japanese style",
+    "reusable bag",
+    "eco friendly",
+    "handmade towel",
+    "square fabric",
+    "floral pattern",
+    "wrapping idea",
+    "Furoshiki Tuch",
+    "Geschenkverpackung",
+    "Wiederverwendbar",
+    "Geschenkidee"
+  ],
+  "taxonomy_id": 6605,
+  "title": "Handgemachtes Furoshiki Tuch 70x70 cm – Japanisches Stoffwickeltuch, Wiederverwendbare Geschenkverpackung und Tasche",
+  "translations": null,
+  "updated_timestamp": 1796823801,
+  "url": "https://www.etsy.com/listing/4636096558/handgemachtes-furoshiki-tuch-70x70-cm",
+  "user": null,
+  "user_id": 1181611731,
+  "videos": null,
+  "views": 1,
+  "when_made": "2020_2026",
+  "who_made": "i_did"
+}
